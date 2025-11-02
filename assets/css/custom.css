@@ -1,0 +1,22 @@
+/* === TABEL === */
+.table thead {
+    background-color: #007bff !important; /* Biru cerah */
+    color: white !important;
+}
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: #f9fafc;
+}
+.table td, .table th {
+    vertical-align: middle;
+}
+
+/* Hover efek baris */
+.table tbody tr:hover {
+    background-color: #e8f0fe;
+    transition: 0.2s;
+}
+
+/* Tombol aksi */
+.btn-outline-danger {
+    border-radius: 6px;
+}
